@@ -1,1 +1,0 @@
-// Stub: DiagnosticDriverInterface.inc

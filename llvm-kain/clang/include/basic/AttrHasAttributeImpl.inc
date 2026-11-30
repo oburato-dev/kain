@@ -1,1 +1,0 @@
-// Stub: AttrHasAttributeImpl.inc

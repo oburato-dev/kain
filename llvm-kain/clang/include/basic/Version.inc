@@ -1,5 +1,0 @@
-// Stub: Version.inc
-#define CLANG_VERSION_MAJOR 19
-#define CLANG_VERSION_MINOR 0
-#define CLANG_VERSION_PATCHLEVEL 0
-#define CLANG_VERSION_STRING "19.0.0"
